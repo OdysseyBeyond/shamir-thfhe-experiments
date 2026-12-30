@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+output/
+grid.csv
+slice.csv
+.DS_Store
